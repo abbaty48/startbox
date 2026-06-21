@@ -1,0 +1,17 @@
+$media_queries: (
+    pc: (breakpoint: '(min-width: 60em)'),
+    table: (breakpoint: '(min-width: 40em) and (max-width: 60em'),
+    mobile: (breakpoint: '(max-width: 40em)')
+);
+
+@mixin mq($size) {
+    @each $type, $descriptor in $media_queries {
+        @if($type == $size) {
+            @if(map-has-key($descriptor, breakpoint)) {
+                @media screen and #{map-get($descriptor, breakpoint)} {
+                    @content;
+                }
+            }
+        }
+    }
+}

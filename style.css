@@ -1,0 +1,781 @@
+/* RESET */
+/*
+html5doctor.com Reset Stylesheets
+v1.6.1
+Last Updated: 2010-09-17
+Author: Richard Clark - http://richclarkdesign.com
+Twitter: @rich_clark
+*/
+html,
+body,
+div,
+span,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+abbr,
+address,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+samp,
+small,
+strong,
+sub,
+sup,
+var,
+b,
+i,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  font-size: 100%;
+  vertical-align: baseline;
+  background: transparent;
+}
+
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+  display: block;
+}
+
+nav ul {
+  list-style: none;
+}
+
+blockquote,
+q {
+  quotes: none;
+}
+
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+  content: "";
+  content: none;
+}
+
+a {
+  margin: 0;
+  padding: 0;
+  font-size: 100%;
+  vertical-align: baseline;
+  background: transparent;
+}
+
+/* change colors to suit your needs */
+ins {
+  background-color: #ff9;
+  color: #000;
+  text-decoration: none;
+}
+
+/* change colors to suit your needs */
+mark {
+  background-color: #ff9;
+  color: #000;
+  font-style: italic;
+  font-weight: bold;
+}
+
+del {
+  text-decoration: line-through;
+}
+
+abbr[title],
+dfn[title] {
+  border-bottom: 1px dotted;
+  cursor: help;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/* change border color to suit your needs */
+hr {
+  display: block;
+  height: 1px;
+  border: 0;
+  margin: 1em 0;
+  padding: 0;
+  border-top: 1px solid #cccccc;
+}
+
+input,
+select {
+  vertical-align: middle;
+}
+
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  transition: all 0.3s;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+html,
+body {
+  min-height: 100vh;
+}
+
+body {
+  color: #454B54;
+  font: normal 400 1.5em/2em "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+svg {
+  fill: #454B54;
+}
+
+.center {
+  width: 90%;
+  max-width: 1500px;
+  min-width: 300/1em;
+  margin: 0 auto;
+  position: relative;
+}
+
+.headerSection, section#cta,
+section#service,
+section#price,
+section#testimonial,
+section#ourTeam,
+section#ourClient {
+  padding: 3em 0;
+  text-align: center;
+}
+.headerSection h1, section#cta h1,
+section#service h1,
+section#price h1,
+section#testimonial h1,
+section#ourTeam h1,
+section#ourClient h1 {
+  font-size: 2.25em;
+  text-transform: uppercase;
+  font-weight: 400;
+  margin-bottom: 15px;
+}
+.headerSection h1 + p, section#cta h1 + p,
+section#service h1 + p,
+section#price h1 + p,
+section#testimonial h1 + p,
+section#ourTeam h1 + p,
+section#ourClient h1 + p {
+  color: hsl(204, 2%, 59%);
+  max-width: 100ch;
+  margin: 0 auto;
+}
+
+#logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  font-size: 1.625em;
+  text-decoration: none;
+}
+#logo svg {
+  width: 1.625em;
+  height: 1.625em;
+}
+#logo span em {
+  font-style: normal;
+  color: #C7D7E2;
+}
+
+body.expanded nav#primary-navigation {
+  right: 0% !important;
+}
+body.expanded button#menu #ml1,
+body.expanded button#menu #ml2,
+body.expanded button#menu #ml3 {
+  transition: all 1s;
+  scale: 0.5;
+  transform-origin: center;
+}
+body.expanded button#menu #ml1 {
+  transform: rotate3d(0, 0, 1, 20deg);
+}
+body.expanded button#menu #ml3 {
+  transform: rotate3d(0, 0, 1, -20deg);
+}
+
+header#hero {
+  min-height: 100vh;
+  position: relative;
+  background-blend-mode: overlay;
+  background: hsl(0, 0%, 98%) url(assets/imgs/hero_bg.webp) 100%/cover no-repeat;
+  display: flex;
+  flex-flow: column;
+  justify-content: space-between;
+}
+header#hero > .header {
+  display: flex;
+  align-items: center;
+  position: fixed;
+  z-index: 9999;
+  width: 100%;
+  padding: 0 1em;
+  margin: 0 auto;
+  background-color: #fff;
+  justify-content: space-between;
+}
+@media screen and (min-width: 60em) {
+  header#hero > .header {
+    top: -20px;
+  }
+}
+header#hero > .header button {
+  outline: none;
+  border: none;
+  cursor: pointer;
+  background: none;
+  right: 0;
+  z-index: 1001;
+  position: absolute;
+  transition: scale 0.4s ease-in-out;
+}
+header#hero > .header button svg {
+  width: 4em;
+  height: 4em;
+  stroke: #454B54;
+}
+header#hero > .header button:hover {
+  scale: 0.8;
+}
+@media screen and (min-width: 60em) {
+  header#hero > .header button {
+    display: none;
+  }
+}
+header#hero > .header nav {
+  display: flex;
+  flex-flow: column;
+  gap: 2em;
+  width: 18.75em;
+  height: 100%;
+  padding: 2em;
+  position: fixed;
+  z-index: 1000;
+  right: -100%;
+  top: 0;
+  bottom: 0;
+  background-color: hsl(0, 0%, 100%);
+  border-left: 1px solid hsl(0, 0%, 93%);
+  transition: all 1s;
+}
+header#hero > .header nav a {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  font-family: inherit;
+  transition: all 0.4s;
+}
+header#hero > .header nav a:active, header#hero > .header nav a:hover {
+  color: #C7D7E2;
+  font-weight: bold;
+}
+header#hero > .header nav a:last-child {
+  background: #454B54;
+  color: white;
+  padding: 0.2em 2em;
+  border-radius: 50px;
+}
+@media screen and (min-width: 60em) {
+  header#hero > .header nav {
+    background-color: transparent;
+    flex-direction: row;
+    height: auto;
+    display: flex;
+    position: relative;
+    flex: 1;
+    right: 0;
+    border: none;
+    place-content: end;
+  }
+}
+header#hero > .header-jumbotron {
+  padding: 2em;
+  display: flex;
+  flex-direction: column;
+  align-content: center;
+  text-align: center;
+  justify-content: space-between;
+  flex: 1;
+  margin-top: 5em;
+}
+header#hero > .header-jumbotron h2,
+header#hero > .header-jumbotron p {
+  font-size: 2.5em;
+  text-transform: uppercase;
+  font-weight: 400;
+  margin: 1.5625em;
+  max-width: 200ch;
+}
+header#hero > .header-jumbotron p {
+  font-size: 1.25em;
+  font-weight: 300;
+}
+
+section#cta {
+  background: #C7D7E2;
+  position: relative;
+  padding: 1em;
+}
+section#cta .center {
+  display: flex;
+  gap: 1em;
+  flex-flow: wrap;
+  align-items: center;
+  justify-content: space-between;
+}
+section#cta p {
+  text-align: left;
+}
+section#cta a {
+  background-color: #454B54;
+  padding: 0.5em 2em;
+  border-radius: 50px;
+  text-decoration: none;
+  vertical-align: middle;
+  color: hsl(0, 0%, 100%);
+}
+section#cta a:hover {
+  background: #17191c;
+}
+
+section#service .s {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-rows: auto 1fr;
+  justify-items: start;
+  position: relative;
+  text-align: left;
+}
+section#service .s svg {
+  width: 6em;
+  height: 6em;
+  grid-column: 1;
+  grid-row: 1;
+}
+section#service .s h4 {
+  grid-column: 2;
+  text-align: left;
+  align-self: center;
+  margin: 5px;
+}
+section#service .s p {
+  text-align: left;
+  grid-column: 1/span 2;
+  grid-row: 2;
+}
+section#service .s.s-right {
+  text-align: right;
+  justify-items: flex-end;
+  grid-template-columns: 1fr auto;
+}
+section#service .s.s-right svg {
+  grid-column: 2;
+  grid-row: 1;
+}
+section#service .s.s-right h4 {
+  grid-column: 1;
+  text-align: right;
+}
+section#service .s.s-right p {
+  text-align: right;
+  grid-column: 1/span 2;
+  grid-row: 2;
+}
+section#service .s5 {
+  display: none;
+  position: absolute;
+  z-index: -1;
+  width: 80%;
+  height: 70%;
+  top: 50%;
+  left: 50%;
+  margin: 2em auto;
+  translate: -50% -50%;
+}
+
+section#price {
+  border: 4px dotted #C7D7E2;
+  border-left: none;
+  border-right: none;
+  text-align: center;
+  padding: 1em;
+}
+section#price article.plans {
+  display: grid;
+  gap: 2em;
+  margin: 4em auto;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+}
+section#price article.plans article header hgroup {
+  border-bottom: 2px solid #C7D7E2;
+}
+section#price article.plans article header hgroup h2 {
+  font-size: 2.75em;
+}
+section#price article.plans article header hgroup h2 span {
+  font-size: 0.4em;
+  font-weight: 400;
+}
+section#price article.plans article header hgroup h3 {
+  font-size: 1.25em;
+  text-transform: uppercase;
+  color: hsl(204, 2%, 59%);
+  font-weight: 300;
+  margin: 0.5em auto;
+}
+section#price article.plans ul li {
+  list-style-type: none;
+  line-height: 3em;
+}
+section#price article.plans ul li span.opt-out {
+  color: hsl(204, 2%, 59%);
+}
+section#price article.plans article footer {
+  margin: 2em auto;
+}
+section#price article.plans article footer a {
+  text-align: center;
+  color: hsl(0, 0%, 98%);
+  padding: 0.8em 2em;
+  display: inline-block;
+  border-radius: 50px;
+  text-decoration: none;
+  background: #454B54;
+}
+section#price article.plans article footer a:hover {
+  background: #2e3238;
+  scale: 0.9;
+}
+section#price article.plans article footer a svg {
+  stroke: hsl(0, 0%, 98%);
+  width: 1em;
+  height: 1em;
+}
+
+section#testimonial {
+  padding: 3em 0;
+  text-align: center;
+  background: #C7D7E2;
+}
+section#testimonial blockquote {
+  margin: 10em auto;
+  width: 80%;
+  position: relative;
+}
+section#testimonial blockquote svg {
+  width: 7em;
+  height: 7em;
+  padding: 1em;
+  border-radius: 50%;
+  background-color: white;
+}
+section#testimonial blockquote p {
+  max-width: 100ch;
+  margin: 0.5em auto;
+}
+section#testimonial blockquote a {
+  color: hsl(0, 0%, 98%);
+}
+section#testimonial blockquote::after, section#testimonial blockquote::before {
+  content: "";
+  position: absolute;
+  width: 5em;
+  height: 5em;
+}
+section#testimonial blockquote::before {
+  right: 1em;
+  top: -100px;
+  background: url("assets/svg/right-qoute.svg") 100%/5em no-repeat;
+}
+section#testimonial blockquote::after {
+  left: 1em;
+  bottom: -100px;
+  background: url("assets/svg/left-quote.svg") 100%/5em no-repeat;
+}
+section#testimonial ul.paging {
+  display: contents;
+}
+section#testimonial ul.paging li {
+  display: inline-block;
+  list-style-type: none;
+  text-indent: -9999px;
+  margin-right: 5px;
+  cursor: pointer;
+  width: 1em;
+  height: 1em;
+  background: hsl(0, 0%, 98%);
+  border-radius: 50%;
+}
+section#testimonial ul.paging li:hover {
+  background: #e0e0e0;
+}
+
+section#ourTeam .team-members {
+  display: flex;
+  gap: 1em;
+  margin: 2em auto;
+  flex-flow: wrap;
+  justify-content: center;
+}
+section#ourTeam .team-members figure {
+  border-radius: 10px;
+  overflow: clip;
+  background-color: #C7D7E2;
+}
+section#ourTeam .team-members figure > svg {
+  margin: 2em auto;
+}
+section#ourTeam .team-members figure figcaption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-flow: wrap;
+  color: white;
+  text-align: left;
+  padding: 0.4em 1em;
+  line-height: normal;
+  background-color: #454B54;
+}
+section#ourTeam .team-members figure figcaption ul li {
+  list-style-type: none;
+  display: inline-block;
+}
+section#ourTeam .team-members figure figcaption ul li a {
+  display: block;
+}
+section#ourTeam .team-members figure figcaption ul li a:hover {
+  scale: 0.8;
+}
+section#ourTeam .team-members figure figcaption svg {
+  width: 1.5em;
+  height: 1.5em;
+  fill: white;
+}
+
+section#ourClient {
+  border: 4px dotted #C7D7E2;
+  border-left: 0;
+  border-right: 0;
+}
+section#ourClient .client-carousel {
+  display: flex;
+  gap: 1em;
+  align-items: center;
+  margin: 5em auto;
+}
+section#ourClient .client-carousel button {
+  outline: 0;
+  border: 0;
+  cursor: pointer;
+  background: transparent;
+}
+section#ourClient .client-carousel button svg {
+  width: 2em;
+  height: 2em;
+  stroke: #454B54;
+}
+section#ourClient .client-carousel .carousel-items {
+  flex: 1;
+  gap: 1em;
+  display: flex;
+  overflow: hidden;
+  align-items: center;
+}
+section#ourClient .client-carousel .carousel-items .c-item figure {
+  display: flex;
+  gap: 1em;
+  padding: 1em;
+  align-items: center;
+  border-radius: 10px/1em;
+  background-color: #C7D7E2;
+}
+section#ourClient .client-carousel .carousel-items .c-item figure .avatar {
+  background-color: hsl(0, 0%, 100%);
+  width: 6em;
+  height: 6em;
+  object-fit: cover;
+  border-radius: 50%;
+}
+section#ourClient .client-carousel .carousel-items .c-item figure figcaption {
+  text-align: left;
+  width: max-content;
+}
+section#ourClient .client-carousel .carousel-items .c-item figure figcaption a {
+  font-family: inherit;
+  color: #454B54;
+}
+
+section#contactUs {
+  background: hsl(0, 0%, 93%) url(assets/imgs/map.webp) 100%/cover no-repeat;
+}
+section#contactUs form {
+  background: rgba(199, 215, 226, 0.5019607843);
+  padding: 2em;
+  display: flex;
+  gap: 1em;
+  flex-flow: column wrap;
+}
+section#contactUs form input,
+section#contactUs form textarea {
+  padding: 1em;
+  font-family: inherit;
+  outline: none;
+  border-radius: 50px;
+  border: 1px solid hsla(216, 10%, 30%, 0.262745098);
+}
+section#contactUs form input::placeholder,
+section#contactUs form textarea::placeholder {
+  color: #cacaca;
+}
+section#contactUs form input:focus,
+section#contactUs form textarea:focus {
+  border: inherit;
+}
+section#contactUs form textarea {
+  border-radius: 25px;
+}
+section#contactUs form button {
+  background: #454B54;
+  cursor: pointer;
+  color: #fff;
+  padding: 1em 2em;
+  border-radius: 50px;
+  outline: none;
+  border: none;
+  align-self: flex-end;
+}
+section#contactUs form button svg {
+  width: 1.5em;
+  height: 1.5em;
+  fill: #fff;
+}
+section#contactUs form button:hover {
+  background: #2e3238;
+}
+@media screen and (min-width: 60em) {
+  section#contactUs form {
+    width: 50vmax;
+  }
+}
+
+footer#content_info div.row1 {
+  display: grid;
+  gap: 2em;
+  align-items: last baseline;
+  grid-template-columns: repeat(auto-fit, minmax(min(50ch, 100%), 1fr));
+  padding: 2em 0;
+}
+footer#content_info div.row1 #logo {
+  margin: 2em auto;
+}
+footer#content_info div.row1 ul li {
+  list-style-type: none;
+}
+footer#content_info div.row1 ul li a {
+  color: inherit;
+  font-family: inherit;
+  text-decoration: none;
+}
+footer#content_info div.row1 ul li a:hover {
+  color: #C7D7E2;
+}
+footer#content_info div.row2 {
+  background-color: #454B54;
+}
+footer#content_info div.row2 > .center {
+  display: flex;
+  padding: 0.56em;
+  color: #fff;
+  align-items: center;
+  justify-content: space-between;
+}
+footer#content_info div.row2 > .center ul {
+  display: flex;
+  gap: 0.5em;
+}
+footer#content_info div.row2 > .center ul li {
+  list-style-type: none;
+}
+footer#content_info div.row2 > .center ul li a {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+}
+footer#content_info div.row2 > .center ul li a:hover {
+  color: #C7D7E2;
+}
+
+/*# sourceMappingURL=style.css.map */
